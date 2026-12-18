@@ -52,9 +52,8 @@ project:
   thumbnail: thumbnail.png
   numbering:
     headings: true
+  downloads:
+    - title: pdf
+      url: 2017-heagy-etal-computers-geosciences-framework.pdf
 site:
   template: article-theme
-  actions:
-    - title: pdf
-      url: 2017-heagy-etal-computers-geosciences-framwework-.pdf
-      static: true
